@@ -967,6 +967,63 @@
       .hero { padding-block:20px 24px; }
       .hero-grid { gap:24px; }
     }
+
+    /* White editorial layout, with contained colour and a numbered football visual. */
+    :root {
+      --bg:#fff; --bg2:#f6f8fc; --deep:#edf3fc; --text:#101f38; --muted:#394c68;
+      --panel:#fff; --border:#cdd8e8; --shadow:#18345912; --blue:#174b9a; --lime:#154590;
+      --green:#17477e; --gold:#7d4d02; --pink:#822d62;
+    }
+    body { background:#fff; }
+    .topbar { background:#fff; }
+    .nav { min-height:64px; gap:16px; }
+    .badge { background:#e5efff; color:#143a83; box-shadow:none; border:1px solid #b4c9ee; }
+    .navlinks { gap:15px; }
+    .navlinks a:hover,.navlinks a:focus-visible { color:#133e91; text-decoration:underline; }
+    .top-tip { display:inline-flex; align-items:center; gap:6px; min-height:44px; padding:4px 12px; border:1px solid #aabfe4; border-radius:10px; color:#173c82; }
+    .top-tip span { font-size:1.25em; line-height:1; }
+    .hero { background:#fff; padding:clamp(28px,5vw,70px) 0 22px; overflow:visible; }
+    .hero .hero-grid { align-items:center; grid-template-columns:minmax(0,1fr) minmax(0,.9fr); gap:clamp(24px,5vw,76px); row-gap:18px; }
+    .hero h1 { font-size:clamp(2.2rem,6vw,5rem); max-width:12ch; }
+    .eyebrow { color:#17458a; background:#f0f5ff; border-color:#bccfee; }
+    .hero .big { max-width:43ch; }
+    .hero-primary { align-items:center; gap:6px 15px; }
+    .hero-primary .btn { width:auto; }
+    .waitlist-link { display:inline-flex; align-items:center; min-height:44px; color:#17458a; text-underline-offset:3px; font-weight:750; }
+    .hero-art { margin:0; width:100%; max-width:570px; justify-self:center; padding:0; overflow:visible; border:0; border-radius:0; background:none; box-shadow:none; }
+    .hero-art svg { display:block; width:100%; height:auto; max-height:380px; overflow:visible; }
+    .hero-resources { grid-column:1/-1; margin:0; column-gap:14px; }
+    .hero-resources a { color:#234b87; }
+    #tip-note { width:100%; color:var(--muted); }
+    .btn-primary { background:#1648af; border-color:#1648af; box-shadow:none; }
+    .btn-pixel,.btn-dark { background:#edf4ff; color:#133d81; border:1px solid #afc4e9; box-shadow:none; }
+    .stats-panel,.pixel-section-card,.final-cta,.notice-card,.card,.footer,details,.impact-item { background:#f6f8fc; color:var(--text); box-shadow:none; }
+    .stats-panel .stat-card,.pixel-preview,.mini { background:#fff; box-shadow:none; }
+    .pixel-board { background:#edf1f8; }
+    .footer strong,.footer-links a { color:#17365f; }
+    .example-box,.example-box strong { color:#573602; }
+    .signal-shell { box-shadow:none; }
+    a:focus-visible,button:focus-visible,details:focus-within { outline:3px solid #2958b4; outline-offset:3px; }
+    @media(max-width:980px) {
+      .nav { flex-direction:row; align-items:center; justify-content:space-between; padding-block:5px; gap:8px; }
+      .navlinks { flex-wrap:nowrap; flex-shrink:0; }
+      .navlinks a.nav-desktop { display:none; }
+      .navlinks .top-tip { white-space:nowrap; }
+    }
+    @media(max-width:780px) {
+      .hero .hero-grid { grid-template-columns:minmax(0,1fr); gap:12px; }
+      .hero-art { max-width:360px; }
+    }
+    @media(max-width:420px) {
+      .hero { padding-top:15px; }
+      .hero h1 { font-size:2rem; max-width:none; margin:8px 0; }
+      .hero-primary { margin-top:8px; }
+      .hero-art svg { max-height:171px; }
+      .brand { gap:6px; font-size:13px; line-height:1.15; }
+      .brand small { font-size:10px; }
+      .badge { width:35px;height:35px; }
+      .top-tip { padding-inline:8px; font-size:13px; }
+    }
   </style>
 
 <link rel="canonical" href="https://cornelius-aurelius.github.io/Sponsor-the-Hidden-Player/">
@@ -993,12 +1050,9 @@
       </a>
 
       <nav class="navlinks" aria-label="Main navigation">
-        <a href="https://cornelius-aurelius.github.io/COLOUR-BLINDNESS-IN-FOOTBALL/">Main Book Page</a>
-        <a href="#stats">Stats</a>
-        <a href="#goals">Goals</a>
-        <a href="#packages">Sponsorship</a>
-        <a class="nav-pill" href="https://cornelius-aurelius.github.io/The-12-000-Pixel-Website---Cornelius-Aurelius---Colour-Blindness-in-Football-Awareness/#top" target="_blank" rel="noopener">🧩 12,000 Pixel Website</a>
-        <a class="btn btn-primary btn-small" href="#packages">Sponsorship waitlist</a>
+        <a class="nav-desktop" href="#pixel-website">Awareness wall</a>
+        <a class="nav-desktop" href="https://corneliusaurelius.com/">CorneliusAurelius.com</a>
+        <a class="top-tip" href="https://buy.stripe.com/28E00jbRIfz8aLI7TGco000" target="_blank" rel="noopener" aria-describedby="tip-note"><span aria-hidden="true">♡</span> Tip Cornelius</a>
       </nav>
     </div>
   </header>
@@ -1012,42 +1066,33 @@
           <p class="big">Help football clubs spot the barriers colour-blind players face. Try the free challenge or get an email when book sponsorship opens.</p>
           <div class="hero-actions hero-primary">
             <a class="btn btn-primary" href="#signal-challenge">Play the free Kit Signal Challenge</a>
-            <a class="btn btn-dark" href="#packages">Book sponsorship waitlist</a>
+            <a class="waitlist-link" href="#packages">Book sponsorship waitlist</a>
           </div>
-          <aside class="creator-support" aria-label="About and personal support">
-            <a href="https://corneliusaurelius.com/">CorneliusAurelius.com</a>
-            <a href="https://buy.stripe.com/28E00jbRIfz8aLI7TGco000" target="_blank" rel="noopener">Tip Cornelius</a>
-            <p>Optional personal tip. It does not buy or sponsor a book.</p>
-          </aside>
-          <div class="hero-resources"><a href="https://cornelius-aurelius.github.io/The-12-000-Pixel-Website---Cornelius-Aurelius---Colour-Blindness-in-Football-Awareness/#top" target="_blank" rel="noopener">12,000 Pixel Website</a>
-            <a href="https://cornelius-aurelius.github.io/COLOUR-BLINDNESS-IN-FOOTBALL/">Read the book preview</a></div>
         </div>
-
-        <aside class="mission-card" aria-label="Why 12,000 matters">
-          <div class="stat-label">Why 12,000?</div>
-
-          <div class="circle-12" aria-hidden="true">
-            <strong>12</strong>
-          </div>
-
-          <h2>The hidden 12 becomes harder to ignore when more people stand with the mission.</h2>
-
-          <p class="muted" style="margin-top: 12px;">
-            The 12,000 Pixel Website gives businesses, clubs and community supporters a simple public way to recognise the issue and stand beside the project.
-          </p>
-
-          <div class="mini-grid">
-            <div class="mini">
-              <strong>12,000</strong>
-              <span>pixel wall + free books mission</span>
-            </div>
-
-            <div class="mini">
-              <strong>3 ways</strong>
-              <span>awareness, support, action</span>
-            </div>
-          </div>
-        </aside>
+        <figure class="mission-card hero-art">
+          <svg viewBox="0 0 480 304" role="img" aria-labelledby="shirt-title" xmlns="http://www.w3.org/2000/svg">
+            <title id="shirt-title">Football shirt with a large number 12 and striped sleeves, on a marked pitch</title>
+            <rect x="1" y="1" width="478" height="302" rx="24" fill="#eaf2ff" stroke="#9fb9ed" stroke-width="2"/>
+            <g fill="none" stroke="#bed1f1" stroke-width="2">
+              <rect x="30" y="28" width="420" height="248" rx="4"/>
+              <path d="M240 28v248M30 93h65v118H30m420-118h-65v118h65"/>
+              <circle cx="240" cy="152" r="55"/>
+            </g>
+            <path d="M195 62l-48 15-38 42 43 35 20-20v110h136V134l20 20 43-35-38-42-48-15c-12 19-78 19-90 0Z" transform="translate(3 5)" fill="#9fb9eb"/>
+            <path d="M195 60l-48 15-38 42 43 35 20-20v110h136V132l20 20 43-35-38-42-48-15c-12 19-78 19-90 0Z" fill="#183e91" stroke="#10234c" stroke-width="4" stroke-linejoin="round"/>
+            <path d="m120 119 34 25m-26-34 33 25m200-16-34 25m26-34-33 25M213 74q27 10 54 0" fill="none" stroke="#c2dcff" stroke-width="5" stroke-linecap="round"/>
+            <g fill="#fff" font-family="Arial,sans-serif" text-anchor="middle" font-weight="800">
+              <text x="240" y="111" font-size="13" letter-spacing="4">THE HIDDEN PLAYER</text>
+              <text x="240" y="201" font-size="92">12</text>
+            </g>
+          </svg>
+        </figure>
+        <div class="hero-resources">
+          <a href="https://cornelius-aurelius.github.io/The-12-000-Pixel-Website---Cornelius-Aurelius---Colour-Blindness-in-Football-Awareness/#top" target="_blank" rel="noopener">12,000 Pixel Website</a>
+          <a href="https://cornelius-aurelius.github.io/COLOUR-BLINDNESS-IN-FOOTBALL/">Read the book preview</a>
+          <a href="https://corneliusaurelius.com/">CorneliusAurelius.com</a>
+          <p id="tip-note">Tips are personal support. They do not buy or sponsor a book.</p>
+        </div>
       </div>
     </section>
 
