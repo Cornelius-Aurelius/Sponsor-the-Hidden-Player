@@ -938,6 +938,34 @@
       #signal-challenge .kit-pitch { gap: 8px; padding: clamp(6px, 2vw, 20px); }
       #signal-challenge .kit-shirt { width: clamp(64px, 20vw, 88px); }
     }
+
+    :root {
+      --bg:#071325; --bg2:#102344; --deep:#040b18;
+      --text:#f7faff; --muted:#cadef8; --blue:#83d5ff; --lime:#b9e8ff; --green:#8acfff;
+    }
+    body { background:radial-gradient(ellipse at 10% 0%,#213f84 0,transparent 36%),linear-gradient(180deg,var(--bg),var(--bg2) 52%,var(--deep)); }
+    .topbar { background:rgba(7,19,37,.96); }
+    .btn-primary { color:#fff; background:#234fcb; border-color:#84aaff; box-shadow:0 10px 24px #132c75; }
+    .btn-dark { color:#eef7ff; background:#142b52; border-color:#6693c8; }
+    .eyebrow { color:#c4eaff; background:#162d55; border-color:#6396c7; }
+    .mission-card,.stats-panel,.pixel-section-card,.final-cta { background:linear-gradient(145deg,#172f59,#101e37); }
+    .hero { padding-block:clamp(24px,4vw,60px) clamp(22px,3vw,42px); }
+    .hero .big { max-width:57ch; margin-bottom:0; line-height:1.42; font-size:clamp(1rem,2vw,1.25rem); }
+    .hero h1 { font-size:clamp(2rem,5.6vw,4.4rem); line-height:1; margin:12px 0; letter-spacing:-.045em; }
+    .hero-primary { margin-top:16px; gap:9px; }
+    .hero-primary .btn { min-height:46px; padding:9px 15px; }
+    .hero-resources,.creator-support { display:flex; align-items:center; flex-wrap:wrap; column-gap:16px; margin-top:9px; font-size:.9rem; }
+    .hero-resources a,.creator-support a { display:inline-flex; align-items:center; min-height:44px; color:#b9e8ff; text-underline-offset:3px; }
+    .creator-support { border-top:1px solid #355783; }
+    .creator-support p { flex-basis:100%; color:var(--muted); }
+    #signal-challenge .signal-shell { background:linear-gradient(145deg,#183664,#0d1f3e); border-color:#668cc0; }
+    @media(max-width:600px) {
+      .nav { gap:4px; padding-block:8px; }
+      .navlinks { gap:2px 11px; }
+      .navlinks .btn { display:none; }
+      .hero { padding-block:20px 24px; }
+      .hero-grid { gap:24px; }
+    }
   </style>
 
 <link rel="canonical" href="https://cornelius-aurelius.github.io/Sponsor-the-Hidden-Player/">
@@ -979,30 +1007,19 @@
       <div class="wrap hero-grid">
         <div>
           <div class="eyebrow">Business Awareness Wall</div>
-
-          <h1>Show the football world this issue is being noticed.</h1>
-
-          <p class="big">
-            The 12,000 Pixel Website is a public awareness wall for businesses, clubs and community supporters who want to stand with the Colour Blindness in Football mission.
-          </p>
-
-          <p class="big">
-            Every visible supporter helps the message travel further: colour blindness in football is real, easy to miss, and worth taking seriously.
-          </p>
-
-          <p class="big">
-            Book sponsorship isn’t open yet. You can still play the free challenge, read the book preview or register your interest in sponsorship.
-          </p>
-
-          <div class="hero-actions"><a class="btn btn-dark" href="#signal-challenge">Play the free Kit Signal Challenge</a>
-            <a class="btn btn-pixel" href="https://cornelius-aurelius.github.io/The-12-000-Pixel-Website---Cornelius-Aurelius---Colour-Blindness-in-Football-Awareness/#top" target="_blank" rel="noopener">View the 12,000 Pixel Website</a>
-            <a class="btn btn-gold" href="#packages">Sponsorship updates</a>
-            <a class="btn btn-dark" href="https://cornelius-aurelius.github.io/COLOUR-BLINDNESS-IN-FOOTBALL/">Read the Book Page</a>
+          <h1>Make the hidden player visible.</h1>
+          <p class="big">Help football clubs spot the barriers colour-blind players face. Try the free challenge or get an email when book sponsorship opens.</p>
+          <div class="hero-actions hero-primary">
+            <a class="btn btn-primary" href="#signal-challenge">Play the free Kit Signal Challenge</a>
+            <a class="btn btn-dark" href="#packages">Book sponsorship waitlist</a>
           </div>
-
-          <p class="small-note">
-            Businesses can stand with the mission through the 12,000 Pixel Website. The awareness wall is separate from paid book sponsorship.
-          </p>
+          <div class="hero-resources"><a href="https://cornelius-aurelius.github.io/The-12-000-Pixel-Website---Cornelius-Aurelius---Colour-Blindness-in-Football-Awareness/#top" target="_blank" rel="noopener">12,000 Pixel Website</a>
+            <a href="https://cornelius-aurelius.github.io/COLOUR-BLINDNESS-IN-FOOTBALL/">Read the book preview</a></div>
+          <aside class="creator-support" aria-label="About and personal support">
+            <a href="https://corneliusaurelius.com/">CorneliusAurelius.com</a>
+            <a href="https://buy.stripe.com/28E00jbRIfz8aLI7TGco000" target="_blank" rel="noopener">Tip Cornelius</a>
+            <p>Optional personal tip. It does not buy or sponsor a book.</p>
+          </aside>
         </div>
 
         <aside class="mission-card" aria-label="Why 12,000 matters">
