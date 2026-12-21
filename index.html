@@ -984,7 +984,7 @@
     .top-tip span { font-size:1.25em; line-height:1; }
     .hero { background:#fff; padding:clamp(28px,5vw,70px) 0 22px; overflow:visible; }
     .hero .hero-grid { align-items:center; grid-template-columns:minmax(0,1fr) minmax(0,.9fr); gap:clamp(24px,5vw,76px); row-gap:18px; }
-    .hero h1 { font-size:clamp(2.2rem,6vw,5rem); max-width:12ch; }
+    .hero h1 { font-size:clamp(2.2rem,5vw,4.25rem); max-width:15ch; }
     .eyebrow { color:#17458a; background:#f0f5ff; border-color:#bccfee; }
     .hero .big { max-width:43ch; }
     .hero-primary { align-items:center; gap:6px 15px; }
@@ -1002,7 +1002,16 @@
     .pixel-board { background:#edf1f8; }
     .footer strong,.footer-links a { color:#17365f; }
     .example-box,.example-box strong { color:#573602; }
-    .signal-shell { box-shadow:none; }
+    #signal-challenge .signal-shell { background:#f3f7ff; border-color:#a9c3e8; box-shadow:none; color:#132641; }
+    #signal-challenge .signal-card, #signal-challenge .signal-stat { background:#fff; border-color:#b6c9e7; color:#132641; }
+    #signal-challenge .signal-intro h2, #signal-challenge .signal-card h3, #signal-challenge .signal-intro p,
+    #signal-challenge .signal-small, #signal-challenge .signal-stat span, #signal-challenge .signal-credit,
+    #signal-challenge .kit-legend, #signal-challenge .signal-meta,
+    #signal-challenge .signal-chip, #signal-challenge .signal-credit a { color:#19385f; }
+    #signal-challenge .signal-meta, #signal-challenge .signal-chip { border-color:#a5bcdf; }
+    .tag.blue-tag { color:#183b71; background:#e7f0ff; border-color:#b2c8eb; }
+    .pixel-section-card { overflow:visible; }
+    @media(max-width:600px) { .pixel-section-card .pixel-preview { max-width:212px; } }
     a:focus-visible,button:focus-visible,details:focus-within { outline:3px solid #2958b4; outline-offset:3px; }
     @media(max-width:980px) {
       .nav { flex-direction:row; align-items:center; justify-content:space-between; padding-block:5px; gap:8px; }
@@ -1018,7 +1027,7 @@
       .hero { padding-top:15px; }
       .hero h1 { font-size:2rem; max-width:none; margin:8px 0; }
       .hero-primary { margin-top:8px; }
-      .hero-art svg { max-height:171px; }
+      .hero-art svg { max-height:148px; }
       .brand { gap:6px; font-size:13px; line-height:1.15; }
       .brand small { font-size:10px; }
       .badge { width:35px;height:35px; }
