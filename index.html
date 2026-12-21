@@ -888,6 +888,56 @@
       .badge { width: 42px; height: 42px; }
       .circle-12 strong { font-size: 118px; }
     }
+
+    /* Responsive layout: keep tracks and long labels inside their cards. */
+    .hero-grid > *, .grid-2 > *, .grid-3 > *, .grid-4 > *,
+    .mini-grid > *, .meaning-grid > *, .pixel-grid > *, .packages > *,
+    .leader-row > *, .impact-item > * { min-width: 0; }
+
+    .brand, .btn, .card, .goal-number, .footer-links a, .signal-card {
+      overflow-wrap: anywhere;
+    }
+
+    .btn, .tag, .nav-pill { max-width: 100%; }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .pixel-board { gap: clamp(2px, 0.5vw, 4px); }
+    section[id], main[id] { scroll-margin-top: 92px; }
+
+    @media (min-width: 601px) and (max-width: 780px) {
+      .packages, .grid-4, .mini-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 1050px) {
+      .pixel-preview { width: min(100%, 32rem); margin-inline: auto; }
+    }
+
+    @media (max-width: 980px) {
+      .topbar { position: static; }
+      .nav { flex-direction: column; align-items: stretch; gap: 12px; padding-block: 12px; }
+      .navlinks { display: flex; flex-wrap: wrap; gap: 6px 12px; }
+      .navlinks a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+      }
+      .navlinks .btn { width: auto; }
+      section[id], main[id], #signal-challenge { scroll-margin-top: 12px; }
+    }
+
+    @media (max-width: 600px) {
+      .grid-3 { grid-template-columns: minmax(0, 1fr); }
+      .hero { padding-block: 36px 28px; }
+      section { padding-block: 28px; }
+      h1 { font-size: clamp(2rem, 10vw, 2.625rem); }
+      .mission-card, .pixel-preview, .final-cta { padding: clamp(12px, 4vw, 24px); }
+      .circle-12 strong { font-size: clamp(5rem, 25vw, 7.375rem); }
+      .goal-number, .meaning-number { font-size: clamp(2rem, 10vw, 3.375rem); }
+      .package.featured .tag { max-width: calc(100% - 68px); }
+      #signal-challenge .kit-pitch { gap: 8px; padding: clamp(6px, 2vw, 20px); }
+      #signal-challenge .kit-shirt { width: clamp(64px, 20vw, 88px); }
+    }
   </style>
 
 <link rel="canonical" href="https://cornelius-aurelius.github.io/Sponsor-the-Hidden-Player/">
